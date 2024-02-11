@@ -23,8 +23,6 @@ Adding kdl-parser
 cd ~/feedback_pouring/src/ws23-feedback-pouring
 git clone https://github.com/orocos/orocos_kinematics_dynamics.git
 
-# clone this inside the repository
-
 # kdl-parser
 sudo apt-get install libkdl-parser-dev
 
