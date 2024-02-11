@@ -20,7 +20,7 @@ git clone https://github.com/HBRS-SDP/ws23-feedback-pouring.git .
 
 Adding kdl-parser
 ```bash
-cd ~/feedback_pouring/src/ws23-feedback-pouring
+cd ~/feedback_pouring/src
 git clone https://github.com/orocos/orocos_kinematics_dynamics.git
 
 # kdl-parser
