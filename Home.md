@@ -44,7 +44,7 @@ cmake --build .
 
 ## run
 ```bash
-cd ~/feedback_pouring/src/outputs/feedback_pouring
+cd ~/feedback_pouring/outputs/feedback_pouring
 
 # run the executable file
 ./filename
