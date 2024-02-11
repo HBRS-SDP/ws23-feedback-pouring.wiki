@@ -18,6 +18,7 @@ cd ~/feedback_pouring/src
 git clone https://github.com/HBRS-SDP/ws23-feedback-pouring.git .
 ```
 
+cd ~/feedback_pouring/src/ws23-feedback-pouring
 Adding kdl-parser
 ```bash
 git clone https://github.com/orocos/orocos_kinematics_dynamics.git
